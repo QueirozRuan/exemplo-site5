@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechPrime - Tecnologia de Ponta ao Seu Alcance</title>
+    <meta name="description" content="Compre os melhores eletrônicos com preços imbatíveis e entrega rápida em todo o Brasil. Smartphones, notebooks, fones de ouvido e muito mais.">
+    <meta name="keywords" content="comprar eletrônicos online, promoção de smartphones, notebook barato, fones de ouvido, smartwatch, acessórios eletrônicos">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#1E3A8A",
+                        secondary: "#374151",
+                        accent: "#EA580C",
+                        light: "#F8FAFC"
+                    },
+                    fontFamily: {
+                        'poppins': ['Poppins', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-poppins bg-light">
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between py-4">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <h1 class="text-2xl font-bold text-primary">Tech<span class="text-accent">Prime</span></h1>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#inicio" class="text-secondary hover:text-accent font-medium transition-colors">Início</a>
+                    <a href="#produtos" class="text-secondary hover:text-accent font-medium transition-colors">Produtos</a>
+                    <a href="#ofertas" class="text-secondary hover:text-accent font-medium transition-colors">Ofertas</a>
+                    <a href="#sobre" class="text-secondary hover:text-accent font-medium transition-colors">Sobre Nós</a>
+                    <a href="#contato" class="text-secondary hover:text-accent font-medium transition-colors">Contato</a>
+                </nav>
+
+                <!-- Search and Actions -->
+                <div class="flex items-center space-x-4">
+                    <!-- Search Bar -->
+                    <div class="hidden md:block relative">
+                        <input type="text" placeholder="Buscar produtos..." class="pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent w-64">
+                        <i class="fas fa-search absolute left-3 top-3 text-gray-400"></i>
+                    </div>
+
+                    <!-- User Actions -->
+                    <div class="flex items-center space-x-4">
+                        <button class="text-gray-600 hover:text-accent transition-colors">
+                            <i class="fas fa-user text-xl"></i>
+                        </button>
+                        <button class="text-gray-600 hover:text-accent transition-colors relative">
+                            <i class="fas fa-shopping-cart text-xl"></i>
+                            <span class="absolute -top-2 -right-2 bg-accent text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">3</span>
+                        </button>
+                    </div>
+
+                    <!-- Mobile Menu Button -->
+                    <button class="md:hidden text-gray-600">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="bg-gradient-to-r from-primary to-blue-900 text-white">
+        <div class="container mx-auto px-4 py-16 md:py-24">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-4">Tecnologia de ponta ao seu alcance</h1>
+                    <p class="text-xl mb-8 text-blue-100">Os melhores eletrônicos com preços imbatíveis e entrega rápida em todo o Brasil.</p>
+                    <button class="bg-accent hover:bg-orange-600 text-white font-bold py-4 px-8 rounded-lg text-lg transition-colors transform hover:scale-105">
+                        Ver Ofertas
+                    </button>
+                </div>
+                <div class="relative">
+                    <img 
+                        src="https://picsum.photos/600/400?random=1" 
+                        alt="Produtos eletrônicos modernos em destaque" 
+                        class="rounded-lg shadow-2xl"
+                        loading="lazy"
+                    >
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="produtos" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Produtos em Destaque</h2>
+                <p class="text-gray-600 text-lg">Os mais vendidos da TechPrime</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Product 1 -->
+                <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow border border-gray-100">
+                    <div class="relative">
+                        <img 
+                            src="https://picsum.photos/300/300?random=2" 
+                            alt="Smartphone Galaxy Pro" 
+                            class="w-full h-48 object-cover rounded-t-lg"
+                            loading="lazy"
+                        >
+                        <span class="absolute top-2 left-2 bg-red-500 text-white px-2 py-1 text-xs rounded">Promoção</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-lg mb-2">Smartphone Galaxy Pro</h3>
+                        <div class="flex items-center mb-2">
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="text-gray-500 text-sm ml-2">(128 avaliações)</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-2xl font-bold text-primary">R$ 1.299</span>
+                                <span class="text-gray-500 line-through text-sm ml-2">R$ 1.599</span>
+                            </div>
+                            <button class="bg-accent hover:bg-orange-600 text-white py-2 px-4 rounded transition-colors">
+                                Comprar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow border border-gray-100">
+                    <div class="relative">
+                        <img 
+                            src="https://picsum.photos/300/300?random=3" 
+                            alt="Notebook Ultra Slim" 
+                            class="w-full h-48 object-cover rounded-t-lg"
+                            loading="lazy"
+                        >
+                        <span class="absolute top-2 left-2 bg-green-500 text-white px-2 py-1 text-xs rounded">Mais Vendido</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-lg mb-2">Notebook Ultra Slim</h3>
+                        <div class="flex items-center mb-2">
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="text-gray-500 text-sm ml-2">(256 avaliações)</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-2xl font-bold text-primary">R$ 2.499</span>
+                            </div>
+                            <button class="bg-accent hover:bg-orange-600 text-white py-2 px-4 rounded transition-colors">
+                                Comprar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow border border-gray-100">
+                    <div class="relative">
+                        <img 
+                            src="https://picsum.photos/300/300?random=4" 
+                            alt="Fone Bluetooth Pro" 
+                            class="w-full h-48 object-cover rounded-t-lg"
+                            loading="lazy"
+                        >
+                        <span class="absolute top-2 left-2 bg-red-500 text-white px-2 py-1 text-xs rounded">Promoção</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-lg mb-2">Fone Bluetooth Pro</h3>
+                        <div class="flex items-center mb-2">
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="text-gray-500 text-sm ml-2">(189 avaliações)</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-2xl font-bold text-primary">R$ 299</span>
+                                <span class="text-gray-500 line-through text-sm ml-2">R$ 399</span>
+                            </div>
+                            <button class="bg-accent hover:bg-orange-600 text-white py-2 px-4 rounded transition-colors">
+                                Comprar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow border border-gray-100">
+                    <div class="relative">
+                        <img 
+                            src="https://picsum.photos/300/300?random=5" 
+                            alt="Smartwatch Elite" 
+                            class="w-full h-48 object-cover rounded-t-lg"
+                            loading="lazy"
+                        >
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-lg mb-2">Smartwatch Elite</h3>
+                        <div class="flex items-center mb-2">
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="text-gray-500 text-sm ml-2">(94 avaliações)</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-2xl font-bold text-primary">R$ 599</span>
+                            </div>
+                            <button class="bg-accent hover:bg-orange-600 text-white py-2 px-4 rounded transition-colors">
+                                Comprar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flash Deals -->
+    <section id="ofertas" class="py-16 bg-primary text-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-8">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Ofertas Relâmpago</h2>
+                <p class="text-blue-200 text-lg">Promoções por tempo limitado!</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Deal 1 -->
+                <div class="bg-white text-gray-800 rounded-lg p-6 text-center">
+                    <div class="mb-4">
+                        <div class="text-sm text-gray-500 mb-2">Termina em:</div>
+                        <div class="text-2xl font-bold text-accent" id="countdown1">02:15:30</div>
+                    </div>
+                    <img 
+                        src="https://picsum.photos/200/200?random=6" 
+                        alt="Tablet Pro Max" 
+                        class="mx-auto mb-4 rounded-lg"
+                        loading="lazy"
+                    >
+                    <h3 class="font-bold text-lg mb-2">Tablet Pro Max</h3>
+                    <div class="flex justify-center items-center mb-4">
+                        <span class="text-2xl font-bold text-primary">R$ 899</span>
+                        <span class="text-gray-500 line-through text-sm ml-2">R$ 1.199</span>
+                    </div>
+                    <button class="bg-accent hover:bg-orange-600 text-white w-full py-3 rounded font-bold transition-colors">
+                        Comprar Agora
+                    </button>
+                </div>
+
+                <!-- Deal 2 -->
+                <div class="bg-white text-gray-800 rounded-lg p-6 text-center">
+                    <div class="mb-4">
+                        <div class="text-sm text-gray-500 mb-2">Termina em:</div>
+                        <div class="text-2xl font-bold text-accent" id="countdown2">01:45:15</div>
+                    </div>
+                    <img 
+                        src="https://picsum.photos/200/200?random=7" 
+                        alt="Caixa de Som Bluetooth" 
+                        class="mx-auto mb-4 rounded-lg"
+                        loading="lazy"
+                    >
+                    <h3 class="font-bold text-lg mb-2">Caixa de Som Bluetooth</h3>
+                    <div class="flex justify-center items-center mb-4">
+                        <span class="text-2xl font-bold text-primary">R$ 199</span>
+                        <span class="text-gray-500 line-through text-sm ml-2">R$ 299</span>
+                    </div>
+                    <button class="bg-accent hover:bg-orange-600 text-white w-full py-3 rounded font-bold transition-colors">
+                        Comprar Agora
+                    </button>
+                </div>
+
+                <!-- Deal 3 -->
+                <div class="bg-white text-gray-800 rounded-lg p-6 text-center">
+                    <div class="mb-4">
+                        <div class="text-sm text-gray-500 mb-2">Termina em:</div>
+                        <div class="text-2xl font-bold text-accent" id="countdown3">03:30:45</div>
+                    </div>
+                    <img 
+                        src="https://picsum.photos/200/200?random=8" 
+                        alt="Mouse Gamer Pro" 
+                        class="mx-auto mb-4 rounded-lg"
+                        loading="lazy"
+                    >
+                    <h3 class="font-bold text-lg mb-2">Mouse Gamer Pro</h3>
+                    <div class="flex justify-center items-center mb-4">
+                        <span class="text-2xl font-bold text-primary">R$ 129</span>
+                        <span class="text-gray-500 line-through text-sm ml-2">R$ 189</span>
+                    </div>
+                    <button class="bg-accent hover:bg-orange-600 text-white w-full py-3 rounded font-bold transition-colors">
+                        Comprar Agora
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="py-16 bg-light">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Categorias</h2>
+                <p class="text-gray-600 text-lg">Encontre o que você precisa</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+                <div class="bg-white rounded-lg p-6 text-center shadow-md hover:shadow-lg transition-shadow cursor-pointer">
+                    <i class="fas fa-mobile-alt text-4xl text-primary mb-4"></i>
+                    <h3 class="font-semibold">Smartphones</h3>
+                </div>
+                <div class="bg-white rounded-lg p-6 text-center shadow-md hover:shadow-lg transition-shadow cursor-pointer">
+                    <i class="fas fa-laptop text-4xl text-primary mb-4"></i>
+                    <h3 class="font-semibold">Notebooks</h3>
+                </div>
+                <div class="bg-white rounded-lg p-6 text-center shadow-md hover:shadow-lg transition-shadow cursor-pointer">
+                    <i class="fas fa-headphones text-4xl text-primary mb-4"></i>
+                    <h3 class="font-semibold">Fones</h3>
+                </div>
+                <div class="bg-white rounded-lg p-6 text-center shadow-md hover:shadow-lg transition-shadow cursor-pointer">
+                    <i class="fas fa-clock text-4xl text-primary mb-4"></i>
+                    <h3 class="font-semibold">Smartwatches</h3>
+                </div>
+                <div class="bg-white rounded-lg p-6 text-center shadow-md hover:shadow-lg transition-shadow cursor-pointer">
+                    <i class="fas fa-gamepad text-4xl text-primary mb-4"></i>
+                    <h3 class="font-semibold">Acessórios</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">O que nossos clientes dizem</h2>
+                <p class="text-gray-600 text-lg">Avaliações reais de clientes satisfeitos</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-light rounded-lg p-6">
+                    <div class="flex items-center mb-4">
+                        <img 
+                            src="https://picsum.photos/60/60?random=9" 
+                            alt="Maria Silva" 
+                            class="rounded-full mr-4"
+                            loading="lazy"
+                        >
+                        <div>
+                            <h4 class="font-semibold">Maria Silva</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Comprei um smartphone e chegou antes do prazo! O produto é excelente e o atendimento foi impecável. Recomendo!"</p>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-light rounded-lg p-6">
+                    <div class="flex items-center mb-4">
+                        <img 
+                            src="https://picsum.photos/60/60?random=10" 
+                            alt="João Santos" 
+                            class="rounded-full mr-4"
+                            loading="lazy"
+                        >
+                        <div>
+                            <h4 class="font-semibold">João Santos</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Notebook de alta qualidade com um preço incrível. A entrega foi rápida e a embalagem muito bem feita. Superou minhas expectativas!"</p>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-light rounded-lg p-6">
+                    <div class="flex items-center mb-4">
+                        <img 
+                            src="https://picsum.photos/60/60?random=11" 
+                            alt="Ana Costa" 
+                            class="rounded-full mr-4"
+                            loading="lazy"
+                        >
+                        <div>
+                            <h4 class="font-semibold">Ana Costa</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Comprei fones de ouvido e o produto é excelente. A qualidade do som é incrível e o suporte pós-venda foi muito atencioso."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="py-16 bg-primary text-white">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">Sobre a TechPrime</h2>
+                    <p class="text-lg mb-4 text-blue-100">
+                        Na TechPrime, nossa missão é levar tecnologia de ponta para todos os brasileiros, com preços acessíveis e entrega rápida em todo o território nacional.
+                    </p>
+                    <p class="text-lg mb-6 text-blue-100">
+                        Com mais de 5 anos no mercado, nos orgulhamos de oferecer produtos de alta qualidade, suporte técnico especializado e uma experiência de compra excepcional.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-accent">50K+</div>
+                            <div class="text-blue-200">Clientes Satisfeitos</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-accent">10K+</div>
+                            <div class="text-blue-200">Produtos Vendidos</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-accent">4.9</div>
+                            <div class="text-blue-200">Avaliação Média</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-accent">24/7</div>
+                            <div class="text-blue-200">Suporte Online</div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <img 
+                        src="https://picsum.photos/500/400?random=12" 
+                        alt="Equipe TechPrime" 
+                        class="rounded-lg shadow-2xl"
+                        loading="lazy"
+                    >
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contato" class="py-16 bg-light">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Entre em Contato</h2>
+                <p class="text-gray-600 text-lg">Tire suas dúvidas ou faça seu pedido</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-bold text-primary mb-6">Informações de Contato</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i class="fas fa-phone text-accent text-xl mr-4"></i>
+                            <div>
+                                <div class="font-semibold">Telefone</div>
+                                <div class="text-gray-600">(11) 9999-9999</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope text-accent text-xl mr-4"></i>
+                            <div>
+                                <div class="font-semibold">Email</div>
+                                <div class="text-gray-600">contato@techprime.com.br</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-accent text-xl mr-4"></i>
+                            <div>
+                                <div class="font-semibold">Endereço</div>
+                                <div class="text-gray-600">Av. Paulista, 1000 - São Paulo, SP</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8">
+                        <h4 class="text-xl font-bold text-primary mb-4">Horário de Atendimento</h4>
+                        <p class="text-gray-600">Segunda a Sexta: 8h às 18h</p>
+                        <p class="text-gray-600">Sábado: 9h às 13h</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg p-8 shadow-md">
+                    <h3 class="text-2xl font-bold text-primary mb-6">Envie uma Mensagem</h3>
+                    <form class="space-y-4">
+                        <div>
+                            <label class="block text-gray-700 mb-2">Nome</label>
+                            <input type="text" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 mb-2">Email</label>
+                            <input type="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 mb-2">Mensagem</label>
+                            <textarea rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent"></textarea>
+                        </div>
+                        <button type="submit" class="bg-accent hover:bg-orange-600 text-white font-bold py-3 px-6 rounded-lg transition-colors w-full">
+                            Enviar Mensagem
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-secondary text-white">
+        <div class="container mx-auto px-4 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">Tech<span class="text-accent">Prime</span></h3>
+                    <p class="text-gray-300 mb-4">Sua loja de confiança em eletrônicos e tecnologia.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-300 hover:text-accent transition-colors">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-accent transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-accent transition-colors">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-accent transition-colors">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Links Rápidos</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#inicio" class="text-gray-300 hover:text-accent transition-colors">Início</a></li>
+                        <li><a href="#produtos" class="text-gray-300 hover:text-accent transition-colors">Produtos</a></li>
+                        <li><a href="#ofertas" class="text-gray-300 hover:text-accent transition-colors">Ofertas</a></li>
+                        <li><a href="#sobre" class="text-gray-300 hover:text-accent transition-colors">Sobre Nós</a></li>
+                        <li><a href="#contato" class="text-gray-300 hover:text-accent transition-colors">Contato</a></li>
+                    </ul>
+                </div>
+
+                <!-- Categories -->
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Categorias</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-accent transition-colors">Smartphones</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-accent transition-colors">Notebooks</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-accent transition-colors">Fones de Ouvido</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-accent transition-colors">Smartwatches</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-accent transition-colors">Acessórios</a></li>
+                    </ul>
+                </div>
+
+                <!-- Payment & Security -->
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Pagamento & Segurança</h4>
+                    <div class="mb-4">
+                        <div class="flex space-x-2 mb-2">
+                            <i class="fab fa-cc-visa text-2xl"></i>
+                            <i class="fab fa-cc-mastercard text-2xl"></i>
+                            <i class="fab fa-cc-paypal text-2xl"></i>
+                        </div>
+                        <p class="text-gray-300 text-sm">Cartão, PIX, Boleto</p>
+                    </div>
+                    <div>
+                        <div class="flex items-center mb-2">
+                            <i class="fas fa-shield-alt text-accent mr-2"></i>
+                            <span class="text-gray-300">Compra 100% Segura</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-truck text-accent mr-2"></i>
+                            <span class="text-gray-300">Entrega para todo Brasil</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-600 mt-8 pt-8 text-center">
+                <p class="text-gray-300">&copy; 2024 TechPrime. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chat Support -->
+    <div class="fixed bottom-4 right-4 z-50">
+        <button class="bg-accent hover:bg-orange-600 text-white rounded-full w-16 h-16 flex items-center justify-center shadow-lg transition-colors">
+            <i class="fas fa-comments text-2xl"></i>
+        </button>
+    </div>
+
+    <script>
+        // Product data
+        const products = [
+            {
+                "id": 1,
+                "name": "Smartphone Galaxy Pro",
+                "price": 1299,
+                "originalPrice": 1599,
+                "rating": 4.5,
+                "reviews": 128,
+                "badge": "Promoção",
+                "badgeColor": "red"
+            },
+            {
+                "id": 2,
+                "name": "Notebook Ultra Slim",
+                "price": 2499,
+                "originalPrice": null,
+                "rating": 5,
+                "reviews": 256,
+                "badge": "Mais Vendido",
+                "badgeColor": "green"
+            },
+            {
+                "id": 3,
+                "name": "Fone Bluetooth Pro",
+                "price": 299,
+                "originalPrice": 399,
+                "rating": 5,
+                "reviews": 189,
+                "badge": "Promoção",
+                "badgeColor": "red"
+            },
+            {
+                "id": 4,
+                "name": "Smartwatch Elite",
+                "price": 599,
+                "originalPrice": null,
+                "rating": 4.5,
+                "reviews": 94,
+                "badge": null,
+                "badgeColor": null
+            }
+        ];
+
+        // Countdown timers for flash deals
+        function startCountdown(elementId, hours, minutes, seconds) {
+            const element = document.getElementById(elementId);
+            let totalSeconds = hours * 3600 + minutes * 60 + seconds;
+
+            const timer = setInterval(() => {
+                if (totalSeconds <= 0) {
+                    clearInterval(timer);
+                    element.textContent = "Oferta encerrada!";
+                    return;
+                }
+
+                totalSeconds--;
+                const hours = Math.floor(totalSeconds / 3600);
+                const minutes = Math.floor((totalSeconds % 3600) / 60);
+                const secs = totalSeconds % 60;
+
+                element.textContent = 
+                    `${hours.toString().padStart(2, '0')}:${minutes.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
+            }, 1000);
+        }
+
+        // Initialize countdowns
+        document.addEventListener('DOMContentLoaded', function() {
+            startCountdown('countdown1', 2, 15, 30);
+            startCountdown('countdown2', 1, 45, 15);
+            startCountdown('countdown3', 3, 30, 45);
+
+            // Smooth scroll for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+
+            // Add to cart functionality
+            document.querySelectorAll('button:contains("Comprar"), button:contains("Comprar Agora")').forEach(button => {
+                button.addEventListener('click', function() {
+                    const productName = this.closest('.bg-white').querySelector('h3').textContent;
+                    alert(`Produto "${productName}" adicionado ao carrinho!`);
+                });
+            });
+        });
+
+        // Mobile menu toggle
+        document.querySelector('.fa-bars').closest('button').addEventListener('click', function() {
+            const nav = document.querySelector('nav');
+            nav.classList.toggle('hidden');
+            nav.classList.toggle('flex');
+            nav.classList.toggle('absolute');
+            nav.classList.toggle('top-16');
+            nav.classList.toggle('left-0');
+            nav.classList.toggle('right-0');
+            nav.classList.toggle('bg-white');
+            nav.classList.toggle('shadow-lg');
+            nav.classList.toggle('p-4');
+            nav.classList.toggle('flex-col');
+            nav.classList.toggle('space-y-4');
+        });
+    </script>
+</body>
+</html>
